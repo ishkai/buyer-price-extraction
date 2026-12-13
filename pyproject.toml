@@ -1,0 +1,15 @@
+[project]
+name = "avito-nlp"
+version = "0.1.0"
+requires-python = ">=3.14"
+dependencies = [
+    "accelerate>=1.16.0",
+    "catboost>=1.2.10",
+    "matplotlib>=3.11.2",
+    "numpy>=2.5.5",
+    "pandas>=3.1.2",
+    "scikit-learn>=1.10.0",
+    "seaborn>=0.13.2",
+    "torch>=2.15.0",
+    "transformers>=5.27.1",
+]

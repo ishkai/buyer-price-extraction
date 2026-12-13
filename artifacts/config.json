@@ -1,0 +1,17 @@
+{
+    "model": "M5.3",
+    "weights": {
+        "m17": 0.4,
+        "m23": 0.4,
+        "m32": 0.2
+    },
+    "thresholds": {
+        "Goods": 0.5,
+        "Transport": 0.5,
+        "Realty": 0.25,
+        "Services": 0.3
+    },
+    "fallback_threshold": 0.9,
+    "primary_extractor": "V1",
+    "fallback_extractor": "V2.3"
+}
